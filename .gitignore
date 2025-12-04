@@ -1,55 +1,36 @@
-# Prerequisites
-*.d
+# IDE/Editor-bezogene Dateien
+.vscode/
+.idea/
+*.swp
+*.swo
+*~*
 
-# Object files
+# STM32CubeIDE spezifische Dateien
+.cproject
+.project
+.settings/
+
+# STM32CubeMX spezifische Dateien
+/*.ioc
+/*.stm32
+
+# Build-Ordner und generierte Dateien
+/build/
+Debug/
+Release/
+
+# Kompiliert Dateien
 *.o
-*.ko
-*.obj
+*.d
 *.elf
-
-# Linker output
-*.ilk
-*.map
-*.exp
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Libraries
-*.lib
-*.a
-*.la
-*.lo
-
-# Shared objects (inc. Windows DLLs)
-*.dll
-*.so
-*.so.*
-*.dylib
-
-# Executables
-*.exe
-*.out
-*.app
-*.i*86
-*.x86_64
+*.bin
 *.hex
+*.map
+*.axf
 
-# Debug files
-*.dSYM/
-*.su
-*.idb
-*.pdb
+# Debug-Ordner (optional, abhängig von deiner Entwicklungsumgebung)
+/.dep/
+/*.dep
 
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
-
-# debug information files
-*.dwo
+# Log-Dateien
+*.log
